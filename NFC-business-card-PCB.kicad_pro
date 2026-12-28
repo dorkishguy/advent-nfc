@@ -47,7 +47,7 @@
         "silk_text_italic": false,
         "silk_text_size_h": 1.0,
         "silk_text_size_v": 1.0,
-        "silk_text_thickness": 0.1,
+        "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
           "border_display_style": 2,
@@ -150,8 +150,8 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "advent6.kicad_pro",
+    "filename": "NFC-business-card-PCB.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -615,48 +615,12 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Type",
-          "name": "Sim.Type",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Pins",
-          "name": "Sim.Pins",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Params",
-          "name": "Sim.Params",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Device",
-          "name": "Sim.Device",
-          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "",
+      "name": "Default Editing",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -696,18 +660,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "advent6.kicad_sch",
-        "name": "Root",
-        "uuid": "e58da9a0-42f6-4e15-add8-47159d2301bc"
+        "filename": "NFC-business-card-PCB.kicad_sch",
+        "name": "NFC-business-card-PCB",
+        "uuid": "b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
       }
     ],
-    "used_designators": "#PWR1-10,C1-2,D1-10,J1,R1-3,U1-2",
+    "used_designators": "AE1,C1,D1,R1,U1-2",
     "variants": []
   },
   "sheets": [
     [
-      "e58da9a0-42f6-4e15-add8-47159d2301bc",
-      "Root"
+      "b1c6c8a2-f513-4677-a6ca-1bd5c93dad10",
+      "NFC-business-card-PCB"
     ]
   ],
   "text_variables": {},
